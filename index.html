@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aqilla Ar Hammar — Full-Stack Developer</title>
+<meta name="description" content="Portfolio of Aqilla Ar Hammar, Full-Stack Developer based in Aceh, Indonesia. Founder of BYTAP, builder of SaaS platforms, dashboards and REST APIs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#profile">Skip to content</a>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+
+<!-- HUD corner brackets -->
+<div class="hud-corner tl" aria-hidden="true"></div>
+<div class="hud-corner tr" aria-hidden="true"></div>
+<div class="hud-corner bl" aria-hidden="true"></div>
+<div class="hud-corner br" aria-hidden="true"></div>
+
+<!-- Custom cursor -->
+<div class="cursor" id="cursor" aria-hidden="true">
+  <span class="cursor-ring"></span>
+  <span class="cursor-dot"></span>
+  <span class="cursor-label" id="cursorLabel">0000 / 0000</span>
+</div>
+
+<!-- Preloader -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader-inner">
+    <p class="pre-boot" id="preBoot">INITIALIZING INTERFACE…</p>
+    <p class="pre-count"><span id="preCount">000</span><span class="pre-pct">%</span></p>
+    <div class="pre-bar"><span id="preBarFill"></span></div>
+    <p class="pre-meta">AQILLA AR HAMMAR — FOLIO_2026 // ACEH, ID</p>
+  </div>
+</div>
+
+<!-- Header / HUD nav -->
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="Aqilla Ar Hammar — home">
+    <span class="brand-mark">A<span>/</span>H</span>
+    <span class="brand-text">AQILLA AR HAMMAR</span>
+  </a>
+  <p class="header-coord mono" aria-hidden="true">5.5483°N&nbsp;&nbsp;95.3238°E</p>
+  <nav class="main-nav" aria-label="Primary">
+    <a href="#profile"><sup>01</sup>Profile</a>
+    <a href="#experience"><sup>02</sup>Experience</a>
+    <a href="#work"><sup>03</sup>Work</a>
+    <a href="#stack"><sup>04</sup>Stack</a>
+    <a href="#contact" class="nav-cta">Contact ↗</a>
+  </nav>
+  <p class="header-clock mono"><span class="live-dot" aria-hidden="true"></span><span data-clock>00:00:00</span> WIB</p>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="hero-grid-overlay" aria-hidden="true"></div>
+
+    <div class="hero-meta mono reveal">
+      <span>FOLIO_2026 // V.2.0</span>
+      <span class="hero-status"><span class="live-dot"></span> ACTIVE — FOUNDER @ BYTAP</span>
+      <span class="hero-meta-right">ACEH, INDONESIA — <span data-clock>00:00:00</span> WIB</span>
+    </div>
+
+    <h1 class="hero-title" aria-label="Aqilla Ar Hammar, Full-Stack Developer">
+      <span class="line reveal-line"><span>AQILLA</span></span>
+      <span class="line outline reveal-line"><span>AR—HAMMAR</span></span>
+    </h1>
+
+    <div class="hero-bottom">
+      <div class="hero-role reveal">
+        <p class="mono hero-role-label">&gt; FULL-STACK DEVELOPER <span class="caret" aria-hidden="true">▌</span></p>
+        <p class="hero-copy">I engineer and deploy full-stack platforms — SaaS dashboards, REST APIs, desktop testing apps and PWA products — from architecture to production.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary magnetic" href="#work">VIEW SELECTED WORK <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-ghost magnetic" href="mailto:destruction527@gmail.com">destruction527@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="hero-side reveal" aria-hidden="true">
+        <svg class="rotating-badge" viewBox="0 0 120 120" width="112" height="112">
+          <defs><path id="circlePath" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+          <text class="badge-text"><textPath href="#circlePath">FULL-STACK DEVELOPER • ACEH — INDONESIA • EST. 2024 • </textPath></text>
+        </svg>
+        <span class="badge-arrow">↓</span>
+      </div>
+    </div>
+
+    <div class="hero-strip mono reveal" aria-hidden="true">
+      <span>SCROLL TO EXPLORE</span>
+      <span>NEXT.JS</span><span>TYPESCRIPT</span><span>NODE.JS</span><span>SUPABASE</span><span>TAILWIND CSS</span><span>VERCEL</span>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>NEXT.JS ✦ TYPESCRIPT ✦ EXPRESS.JS ✦ SUPABASE ✦ POSTGRESQL ✦ TAILWIND CSS ✦ FIREBASE ✦ REST API ✦ PWA ✦ VERCEL ✦&nbsp;</span>
+      <span>NEXT.JS ✦ TYPESCRIPT ✦ EXPRESS.JS ✦ SUPABASE ✦ POSTGRESQL ✦ TAILWIND CSS ✦ FIREBASE ✦ REST API ✦ PWA ✦ VERCEL ✦&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ============ 01 PROFILE ============ -->
+  <section class="section" id="profile">
+    <div class="section-head reveal">
+      <p class="section-label mono"><span>[01]</span> PROFILE / DOSSIER</p>
+      <p class="section-index mono" aria-hidden="true">01 — 05</p>
+    </div>
+
+    <div class="profile-grid">
+      <div class="reveal">
+        <h2 class="section-title">BUILT TO<br>SHIP<span class="accent">.</span></h2>
+        <p class="lead">A passionate Full-Stack Developer with a strong foundation in both front-end and back-end technologies. My commitment to delivering high-quality, user-centric solutions drives me to innovate and collaborate — I thrive in fast-paced environments and help shape the future of the projects I join.</p>
+        <p class="body-copy">From founding a QR &amp; NTAG activation platform, to engineering an all-in-one SaaS exam-simulation platform for tutoring institutions, to building core web infrastructure for a commerce product — I work across the whole stack: architecture, interface, API, database, deployment.</p>
+
+        <!-- Terminal -->
+        <div class="terminal" aria-label="Interactive terminal">
+          <div class="terminal-bar mono">
+            <span class="term-dot"></span><span class="term-dot"></span><span class="term-dot"></span>
+            <span class="term-title">operator@aqilla: ~/profile</span>
+          </div>
+          <div class="terminal-body mono" id="terminalBody" aria-live="polite">
+            <p><span class="term-prompt">visitor@folio:~$</span> ./run --help</p>
+            <p class="term-out">Select a command below to query the operator.</p>
+          </div>
+          <div class="terminal-cmds mono">
+            <button type="button" data-cmd="whoami">$ whoami</button>
+            <button type="button" data-cmd="skills">$ skills</button>
+            <button type="button" data-cmd="contact">$ contact</button>
+          </div>
+        </div>
+      </div>
+
+      <dl class="data-table reveal">
+        <div><dt class="mono">NAME</dt><dd>Aqilla Ar Hammar</dd></div>
+        <div><dt class="mono">BASE</dt><dd>Aceh, Indonesia <span class="muted">(5.5483°N, 95.3238°E)</span></dd></div>
+        <div><dt class="mono">ROLE</dt><dd>Full-Stack Developer</dd></div>
+        <div><dt class="mono">CURRENT</dt><dd>Founder @ BYTAP <span class="muted">·</span> Full-Stack Web Developer @ Collmerce</dd></div>
+        <div><dt class="mono">FOCUS</dt><dd>SaaS platforms, dashboards, APIs, desktop apps</dd></div>
+        <div><dt class="mono">EDUCATION</dt><dd>Bachelor's — Information Technology Education, Ar-Raniry Islamic State University (2022–2026)</dd></div>
+        <div><dt class="mono">LANGUAGES</dt><dd>Bahasa Indonesia — Fluent<br>English — Intermediate</dd></div>
+        <div><dt class="mono">CONTACT</dt><dd><a href="mailto:destruction527@gmail.com">destruction527@gmail.com</a><br><a href="tel:+6289509617818">+62 895-0961-7818</a></dd></div>
+      </dl>
+    </div>
+
+    <div class="stat-strip reveal" aria-label="Key figures">
+      <div class="stat"><span class="stat-num" data-count="3">0</span><span class="stat-label mono">ROLES SHIPPED</span></div>
+      <div class="stat"><span class="stat-num" data-count="7">0</span><span class="stat-label mono">TECH — BYTAP STACK</span></div>
+      <div class="stat"><span class="stat-num">01</span><span class="stat-label mono">STARTUP FOUNDED</span></div>
+      <div class="stat"><span class="stat-num">02</span><span class="stat-label mono">LANGUAGES</span></div>
+    </div>
+  </section>
+
+  <!-- ============ 02 EXPERIENCE ============ -->
+  <section class="section" id="experience">
+    <div class="section-head reveal">
+      <p class="section-label mono"><span>[02]</span> EXPERIENCE / DEPLOYMENT LOG</p>
+      <p class="section-index mono" aria-hidden="true">02 — 05</p>
+    </div>
+    <h2 class="section-title reveal">DEPLOYMENT<br>LOG<span class="accent">.</span></h2>
+
+    <div class="exp-list">
+
+      <article class="exp-item reveal">
+        <button class="exp-head" type="button" aria-expanded="true">
+          <span class="exp-idx mono">001</span>
+          <span class="exp-main">
+            <span class="exp-role">Founder &amp; Full-Stack Developer</span>
+            <span class="exp-company">BYTAP — QR &amp; NTAG Card Activation Platform</span>
+          </span>
+          <span class="exp-meta mono"><span>2026 — PRESENT</span><span class="exp-loc">REMOTE / ACEH, ID</span></span>
+          <span class="exp-toggle" aria-hidden="true">−</span>
+        </button>
+        <div class="exp-body">
+          <p>Founded and built a startup platform delivering a digital solution to boost businesses' Google Reviews through QR Code and NTAG215 smart cards.</p>
+          <ul>
+            <li>Full-stack web platform with an admin dashboard and field sales team management.</li>
+            <li>Role-based access control (RBAC) system for Admin and Sales roles.</li>
+            <li>QR Code generator and dynamic redirect engine.</li>
+            <li>REST API with Express.js, integrated with Supabase PostgreSQL.</li>
+            <li>Deployed to Vercel on a custom domain — <a href="https://bytap.my.id" target="_blank" rel="noopener">bytap.my.id</a>.</li>
+            <li>Progressive Web App (PWA) capabilities for a native-app-like mobile experience.</li>
+          </ul>
+          <p class="exp-stack mono">STACK: NEXT.JS · TYPESCRIPT · NODE.JS · EXPRESS.JS · SUPABASE · TAILWIND CSS · VERCEL</p>
+        </div>
+      </article>
+
+      <article class="exp-item reveal">
+        <button class="exp-head" type="button" aria-expanded="false">
+          <span class="exp-idx mono">002</span>
+          <span class="exp-main">
+            <span class="exp-role">Full-Stack Developer</span>
+            <span class="exp-company">Bintang Cendekia Tutoring Institutions</span>
+          </span>
+          <span class="exp-meta mono"><span>DEC 2025 — MAR 2026</span><span class="exp-loc">ACEH, INDONESIA</span></span>
+          <span class="exp-toggle" aria-hidden="true">+</span>
+        </button>
+        <div class="exp-body">
+          <p>Engineered an all-in-one SaaS platform optimizing psychological and academic exam simulation workflows.</p>
+          <ul>
+            <li>Spearheaded B2B technical sales and product demos, onboarding regional tutoring institutions (Bimbel) and transitioning them from manual testing to digital workflows.</li>
+            <li>Developed a high-performance desktop student testing application (.exe) integrated with a dynamic Next.js web dashboard using Turbopack for production monitoring.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="exp-item reveal">
+        <button class="exp-head" type="button" aria-expanded="false">
+          <span class="exp-idx mono">003</span>
+          <span class="exp-main">
+            <span class="exp-role">Full-Stack Web Developer</span>
+            <span class="exp-company">Collmerce</span>
+          </span>
+          <span class="exp-meta mono"><span>NOV 2024 — CURRENT</span><span class="exp-loc">REMOTE / JAKARTA, ID</span></span>
+          <span class="exp-toggle" aria-hidden="true">+</span>
+        </button>
+        <div class="exp-body">
+          <p>Architected and developed the core full-stack web infrastructure for Collmerce, ensuring high scalability and smooth user experiences.</p>
+          <ul>
+            <li>Built responsive, modern and intuitive web interfaces, leveraging clean state management and optimized front-end performance.</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ 03 WORK / BYTAP ============ -->
+  <section class="section" id="work">
+    <div class="section-head reveal">
+      <p class="section-label mono"><span>[03]</span> SELECTED WORK / FEATURED SYSTEM</p>
+      <p class="section-index mono" aria-hidden="true">03 — 05</p>
+    </div>
+    <h2 class="section-title reveal">FEATURED<br>SYSTEM<span class="accent">.</span></h2>
+
+    <article class="bytap reveal" id="bytapCard">
+      <div class="bytap-tilt" id="bytapTilt">
+        <div class="bytap-visual">
+          <div class="bytap-topline mono"><span>BYTAP.SYS</span><span>NTAG215 // NFC</span></div>
+          <canvas id="qrCanvas" width="300" height="300" aria-label="Generated QR-style token pattern"></canvas>
+          <div class="bytap-botline mono"><span id="tokenLabel">TOKEN: 0xA71F-0042</span><button type="button" id="regenToken" class="regen-btn">↻ REGENERATE</button></div>
+        </div>
+        <div class="bytap-copy">
+          <p class="mono bytap-kicker">FOUNDER &amp; FULL-STACK DEVELOPER — 2026</p>
+          <h3 class="bytap-name">BYTAP<span class="accent">.</span></h3>
+          <p class="bytap-tagline">QR &amp; NTAG card activation platform that boosts businesses' Google Reviews — tap a card, land on a review, grow.</p>
+          <ul class="bytap-points">
+            <li><span class="mono">01</span> Admin dashboard + field sales team management</li>
+            <li><span class="mono">02</span> RBAC for Admin &amp; Sales roles</li>
+            <li><span class="mono">03</span> QR generator + dynamic redirect engine</li>
+            <li><span class="mono">04</span> Express REST API on Supabase PostgreSQL</li>
+            <li><span class="mono">05</span> PWA — native-app feel on mobile</li>
+          </ul>
+          <p class="tag-row mono" aria-label="Tech stack">
+            <span>NEXT.JS</span><span>TYPESCRIPT</span><span>NODE.JS</span><span>EXPRESS.JS</span><span>SUPABASE</span><span>POSTGRESQL</span><span>TAILWIND</span><span>VERCEL</span><span>PWA</span>
+          </p>
+          <a class="btn btn-primary magnetic" href="https://bytap.my.id" target="_blank" rel="noopener">VISIT LIVE PLATFORM ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <div class="work-grid">
+      <article class="work-card reveal">
+        <p class="mono work-idx">SYS.002 — SAAS / DESKTOP</p>
+        <h3>Bintang Cendekia</h3>
+        <p>All-in-one SaaS exam-simulation platform for tutoring institutions — a high-performance desktop testing app (.exe) synced with a Next.js + Turbopack monitoring dashboard. Includes B2B onboarding of regional Bimbel from manual to digital workflows.</p>
+        <p class="mono work-stack">NEXT.JS · TURBOPACK · DESKTOP APP</p>
+      </article>
+      <article class="work-card reveal">
+        <p class="mono work-idx">SYS.003 — WEB INFRASTRUCTURE</p>
+        <h3>Collmerce</h3>
+        <p>Core full-stack web infrastructure for Collmerce — scalable architecture, responsive modern interfaces, clean state management and optimized front-end performance.</p>
+        <p class="mono work-stack">FULL-STACK · STATE MANAGEMENT · PERFORMANCE</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 04 STACK ============ -->
+  <section class="section" id="stack">
+    <div class="section-head reveal">
+      <p class="section-label mono"><span>[04]</span> CAPABILITIES / ARSENAL</p>
+      <p class="section-index mono" aria-hidden="true">04 — 05</p>
+    </div>
+    <h2 class="section-title reveal">ARSENAL<span class="accent">.</span></h2>
+
+    <div class="stack-grid">
+      <div class="stack-col reveal">
+        <h3 class="mono stack-col-title">KEY SKILLS</h3>
+        <ul class="skill-list">
+          <li><span>Full-Stack Web Development</span><span class="skill-arrow" aria-hidden="true">→</span></li>
+          <li><span>Software Architecture</span><span class="skill-arrow" aria-hidden="true">→</span></li>
+          <li><span>API Design</span><span class="skill-arrow" aria-hidden="true">→</span></li>
+          <li><span>Real-Time Database Management</span><span class="skill-arrow" aria-hidden="true">→</span></li>
+          <li><span>Frontend &amp; Desktop Engineering</span><span class="skill-arrow" aria-hidden="true">→</span></li>
+          <li><span>Technical B2B Sales</span><span class="skill-arrow" aria-hidden="true">→</span></li>
+        </ul>
+      </div>
+      <div class="stack-col reveal">
+        <h3 class="mono stack-col-title">TECHNICAL SKILLS</h3>
+        <ul class="skill-list">
+          <li><span>Next.js &amp; React</span><span class="skill-arrow" aria-hidden="true">→</span></li>
+          <li><span>Python Development</span><span class="skill-arrow" aria-hidden="true">→</span></li>
+          <li><span>Firebase Realtime Database</span><span class="skill-arrow" aria-hidden="true">→</span></li>
+          <li><span>Supabase &amp; SQL Cloud Storage</span><span class="skill-arrow" aria-hidden="true">→</span></li>
+          <li><span>CMS &amp; SaaS Management</span><span class="skill-arrow" aria-hidden="true">→</span></li>
+          <li><span>System Troubleshooting &amp; Bug Fixing</span><span class="skill-arrow" aria-hidden="true">→</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="edu reveal">
+      <p class="mono edu-label">EDUCATION</p>
+      <p class="edu-name">Ar-Raniry Islamic State University — Banda Aceh</p>
+      <p class="edu-detail">Bachelor's Degree, Information Technology Education · 2022 — 2026</p>
+    </div>
+  </section>
+
+  <!-- ============ 05 CONTACT ============ -->
+  <section class="section contact" id="contact">
+    <div class="section-head reveal">
+      <p class="section-label mono"><span>[05]</span> TRANSMISSION / CONTACT</p>
+      <p class="section-index mono" aria-hidden="true">05 — 05</p>
+    </div>
+
+    <h2 class="contact-title reveal">OPEN A<br>CHANNEL<span class="accent">.</span></h2>
+    <p class="contact-copy reveal">For full-stack builds, SaaS platforms, dashboards and product engineering — the channel is open.</p>
+
+    <a class="contact-email reveal" href="mailto:destruction527@gmail.com">
+      <span>destruction527@gmail.com</span><span class="contact-email-arrow" aria-hidden="true">↗</span>
+    </a>
+
+    <div class="contact-grid reveal">
+      <div>
+        <p class="mono contact-label">PHONE / WHATSAPP</p>
+        <a href="tel:+6289509617818">+62 895-0961-7818</a>
+      </div>
+      <div>
+        <p class="mono contact-label">LINKEDIN</p>
+        <a href="https://www.linkedin.com/in/aqilla-ar-hammar-139692412/" target="_blank" rel="noopener">linkedin.com/in/aqilla-ar-hammar ↗</a>
+      </div>
+      <div>
+        <p class="mono contact-label">BASE LOCATION</p>
+        <p>Aceh, Indonesia — 5.5483°N / 95.3238°E</p>
+      </div>
+      <div>
+        <p class="mono contact-label">LOCAL TIME</p>
+        <p><span data-clock>00:00:00</span> WIB (UTC+7)</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer mono">
+  <span>© 2026 AQILLA AR HAMMAR</span>
+  <span class="footer-mid" aria-hidden="true">FULL-STACK DEVELOPER — ACEH, ID</span>
+  <a href="#top">BACK TO TOP ↑</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
